@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "nikic/php-parser",
-            "version": "v5.9.0",
+            "version": "v5.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nikic/PHP-Parser.git",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def"
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/9e33da9553fe7786f0962b35f4e4ecf01be89def",
-                "reference": "9e33da9553fe7786f0962b35f4e4ecf01be89def",
+                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/95d3450d7b8421795182fb4e310aa3c949423fa7",
+                "reference": "95d3450d7b8421795182fb4e310aa3c949423fa7",
                 "shasum": ""
             },
             "require": {
@@ -59,10 +59,10 @@
             ],
             "support": {
                 "issues": "https://github.com/nikic/PHP-Parser/issues",
-                "source": "https://github.com/nikic/PHP-Parser/tree/v5.9.0"
+                "source": "https://github.com/nikic/PHP-Parser/tree/v5.10.0"
             },
-            "time": "2026-09-13T18:51:52+00:00",
-            "published-time": "2026-09-13T18:53:16+00:00"
+            "time": "2026-11-28T17:47:43+00:00",
+            "published-time": "2026-11-28T17:48:41+00:00"
         },
         {
             "name": "pds/composer-script-names",
@@ -1172,16 +1172,16 @@
         },
         {
             "name": "phalcon/talon",
-            "version": "v1.0.4",
+            "version": "v1.0.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phalcon/talon.git",
-                "reference": "714766c29770c4f50719765d7f2076e4be1f95c7"
+                "reference": "1b2bd1639a35913c84dbf74282443d8b0bdfcfa7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phalcon/talon/zipball/714766c29770c4f50719765d7f2076e4be1f95c7",
-                "reference": "714766c29770c4f50719765d7f2076e4be1f95c7",
+                "url": "https://api.github.com/repos/phalcon/talon/zipball/1b2bd1639a35913c84dbf74282443d8b0bdfcfa7",
+                "reference": "1b2bd1639a35913c84dbf74282443d8b0bdfcfa7",
                 "shasum": ""
             },
             "require": {
@@ -1199,7 +1199,7 @@
                 "pds/composer-script-names": "^1",
                 "pds/skeleton": "^1",
                 "phalcon/code-quality": "^1.0",
-                "phalcon/phalcon": "^6.0@beta || ^6.0",
+                "phalcon/phalcon": "^6.0",
                 "phpstan/phpstan": "^2",
                 "phpunit/phpcov": "^9",
                 "phpunit/phpunit": "^10.5",
@@ -1235,7 +1235,7 @@
             ],
             "support": {
                 "issues": "https://github.com/phalcon/talon/issues",
-                "source": "https://github.com/phalcon/talon/tree/v1.0.4"
+                "source": "https://github.com/phalcon/talon/tree/v1.0.5"
             },
             "funding": [
                 {
@@ -1247,8 +1247,8 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-09-09T02:58:32+00:00",
-            "published-time": "2026-09-09T03:01:08+00:00"
+            "time": "2026-11-28T22:31:48+00:00",
+            "published-time": "2026-11-28T22:33:06+00:00"
         },
         {
             "name": "phalcon/zephir",
@@ -1256,12 +1256,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/zephir-lang/zephir.git",
-                "reference": "c5741fe0568cb2f595264eaaa6800e2c00132dbf"
+                "reference": "25e24d6c01f29cd4680dd8957c7a16448ea8cfe2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/zephir-lang/zephir/zipball/c5741fe0568cb2f595264eaaa6800e2c00132dbf",
-                "reference": "c5741fe0568cb2f595264eaaa6800e2c00132dbf",
+                "url": "https://api.github.com/repos/zephir-lang/zephir/zipball/25e24d6c01f29cd4680dd8957c7a16448ea8cfe2",
+                "reference": "25e24d6c01f29cd4680dd8957c7a16448ea8cfe2",
                 "shasum": ""
             },
             "require": {
@@ -1338,8 +1338,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-26T13:58:37+00:00",
-            "published-time": "2026-11-26T13:58:43+00:00"
+            "time": "2026-11-30T17:22:12+00:00",
+            "published-time": "2026-11-30T17:22:18+00:00"
         },
         {
             "name": "phar-io/manifest",
@@ -1463,16 +1463,16 @@
         },
         {
             "name": "phpstan/phpdoc-parser",
-            "version": "2.4.2",
+            "version": "2.5.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpdoc-parser.git",
-                "reference": "f80e753caa465ab4f93cb265ae32e2e8cb02c3f3"
+                "reference": "839c252522bb9d2be16ce89d99487d2a75eadc8e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/f80e753caa465ab4f93cb265ae32e2e8cb02c3f3",
-                "reference": "f80e753caa465ab4f93cb265ae32e2e8cb02c3f3",
+                "url": "https://api.github.com/repos/phpstan/phpdoc-parser/zipball/839c252522bb9d2be16ce89d99487d2a75eadc8e",
+                "reference": "839c252522bb9d2be16ce89d99487d2a75eadc8e",
                 "shasum": ""
             },
             "require": {
@@ -1504,10 +1504,10 @@
             "description": "PHPDoc parser with support for nullable, intersection and generic types",
             "support": {
                 "issues": "https://github.com/phpstan/phpdoc-parser/issues",
-                "source": "https://github.com/phpstan/phpdoc-parser/tree/2.4.2"
+                "source": "https://github.com/phpstan/phpdoc-parser/tree/2.5.1"
             },
-            "time": "2026-11-25T13:45:51+00:00",
-            "published-time": "2026-11-25T13:46:33+00:00"
+            "time": "2026-11-28T13:46:42+00:00",
+            "published-time": "2026-11-28T13:47:37+00:00"
         },
         {
             "name": "phpstan/phpstan",
