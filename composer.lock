@@ -1256,12 +1256,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/zephir-lang/zephir.git",
-                "reference": "aa32c04889505c3461daad8eadbaac6cdeaa9463"
+                "reference": "ae724b43e139efc5c23d23c81ab5ddcf49132c0e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/zephir-lang/zephir/zipball/aa32c04889505c3461daad8eadbaac6cdeaa9463",
-                "reference": "aa32c04889505c3461daad8eadbaac6cdeaa9463",
+                "url": "https://api.github.com/repos/zephir-lang/zephir/zipball/ae724b43e139efc5c23d23c81ab5ddcf49132c0e",
+                "reference": "ae724b43e139efc5c23d23c81ab5ddcf49132c0e",
                 "shasum": ""
             },
             "require": {
@@ -1338,8 +1338,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-20T21:31:57+00:00",
-            "published-time": "2026-12-20T21:32:02+00:00"
+            "time": "2026-12-23T22:26:14+00:00",
+            "published-time": "2026-12-23T22:26:19+00:00"
         },
         {
             "name": "phar-io/manifest",
