@@ -27,7 +27,7 @@ trait Sample
      *
      * @return string
      */
-    public static function toLower(string! text, bool trim = true) -> string
+    public static function toLower(string text, bool trim = true) -> string
     {
         return text;
     }
